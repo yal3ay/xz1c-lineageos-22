@@ -1,10 +1,10 @@
 {
   "MANUFACTURER": "Google",
-  "MODEL": "Pixel 11 Pro",
-  "FINGERPRINT": "google/grizzly_beta/grizzly:CANARY/ZP11.261016.008/16754936:user/release-keys",
-  "PRODUCT": "grizzly_beta",
-  "DEVICE": "grizzly",
+  "MODEL": "Pixel 10",
+  "FINGERPRINT": "google/frankel_beta/frankel:CANARY/ZP11.261016.008/16754936:user/release-keys",
+  "PRODUCT": "frankel_beta",
+  "DEVICE": "frankel",
   "SECURITY_PATCH": "2026-11-05",
   "DEVICE_INITIAL_SDK_INT": "32",
-  "generated": "2026-11-05T10:50Z"
+  "generated": "2026-12-04T04:12Z"
 }
